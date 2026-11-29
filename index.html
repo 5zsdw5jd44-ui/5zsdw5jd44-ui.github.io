@@ -4,31 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mundo Melhor Notícias</title>
-<meta name="description" content="Vídeos curtos com as melhores notícias positivas da semana.">
+<meta name="description" content="Vídeos curtos no YouTube com as melhores notícias positivas da semana.">
 <style>
-  :root { --fundo: #fffaf3; --texto: #1d2433; --destaque: #e65100; --suave: #5b6372; }
+  :root { --fundo: #fffaf3; --texto: #1d2433; --destaque: #e65100; --suave: #5b6372; --borda: #e8dccb; --yt: #ff0000; }
   @media (prefers-color-scheme: dark) {
-    :root { --fundo: #15181f; --texto: #eef1f6; --destaque: #ffab6b; --suave: #a7b0bf; }
+    :root { --fundo: #15181f; --texto: #eef1f6; --destaque: #ffab6b; --suave: #a7b0bf; --borda: #2c3340; }
   }
   body { margin: 0; background: var(--fundo); color: var(--texto);
          font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
   main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
   h1 { margin: 0 0 8px; font-size: 2rem; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
   .selo { color: var(--destaque); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; font-size: .85rem; }
+  .yt { display: inline-flex; align-items: center; gap: 10px; margin: 16px 0 0; padding: 10px 14px;
+        border: 1px solid var(--borda); border-radius: 10px; font-weight: 600; }
+  .yt svg { flex: none; }
   a { color: var(--destaque); }
-  footer { margin-top: 48px; color: var(--suave); font-size: .9rem; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--borda); color: var(--suave); font-size: .95rem; }
+  footer a { margin-right: 16px; }
 </style>
 </head>
 <body>
 <main>
   <p class="selo">Boas notícias toda semana</p>
   <h1>Mundo Melhor Notícias</h1>
-  <p>Canal de vídeos curtos com as melhores notícias positivas da semana: avanços na
-     medicina, descobertas científicas, recordes, inovações na agricultura e na
+  <p>Canal no YouTube com vídeos curtos (Shorts) das melhores notícias positivas da semana:
+     avanços na medicina, descobertas científicas, recordes, inovações na agricultura e na
      tecnologia, conquistas sociais e ambientais.</p>
-  <p>Toda notícia cita a fonte original e traz o link para a reportagem completa.</p>
+  <p>Toda notícia cita a fonte original, e a descrição de cada vídeo traz o link para a
+     reportagem completa.</p>
+
+  <p class="yt">
+    <svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true">
+      <rect width="28" height="20" rx="5" fill="var(--yt)"/>
+      <path d="M11 5.5v9l8-4.5z" fill="#fff"/>
+    </svg>
+    Publicado no YouTube · usa os Serviços de API do YouTube
+  </p>
+
+  <h2>Sobre a ferramenta de publicação</h2>
+  <p>Os vídeos do canal são enviados ao YouTube por uma ferramenta própria, usada apenas pelo
+     dono do canal, por meio dos Serviços de API do YouTube. Cada vídeo é revisado e aprovado
+     manualmente antes de ser publicado.</p>
+
   <footer>
     <a href="privacidade.html">Política de Privacidade</a>
+    <a href="termos.html">Termos de Utilização</a>
+    <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>
   </footer>
 </main>
 </body>

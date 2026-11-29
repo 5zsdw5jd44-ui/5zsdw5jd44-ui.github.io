@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade – Mundo Melhor Notícias</title>
 <style>
-  :root { --fundo: #fffaf3; --texto: #1d2433; --destaque: #e65100; --suave: #5b6372; }
+  :root { --fundo: #fffaf3; --texto: #1d2433; --destaque: #e65100; --suave: #5b6372; --borda: #e8dccb; }
   @media (prefers-color-scheme: dark) {
-    :root { --fundo: #15181f; --texto: #eef1f6; --destaque: #ffab6b; --suave: #a7b0bf; }
+    :root { --fundo: #15181f; --texto: #eef1f6; --destaque: #ffab6b; --suave: #a7b0bf; --borda: #2c3340; }
   }
   body { margin: 0; background: var(--fundo); color: var(--texto);
          font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
@@ -16,39 +16,56 @@
   h2 { font-size: 1.1rem; margin: 28px 0 6px; }
   a { color: var(--destaque); }
   .data { color: var(--suave); font-size: .9rem; }
+  .yt { border: 1px solid var(--borda); border-radius: 10px; padding: 4px 16px 12px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="data">Última atualização: 28 de novembro de 2026</p>
+  <p class="data">Última atualização: 29 de novembro de 2026</p>
 
   <p>O aplicativo <b>Mundo Melhor Notícias</b> é usado exclusivamente pelo dono do canal
      Mundo Melhor Notícias para enviar e publicar os vídeos do próprio canal no YouTube.
      Ele não é oferecido a outras pessoas.</p>
 
-  <h2>Dados acessados</h2>
+  <div class="yt">
+    <h2>Uso dos Serviços de API do YouTube</h2>
+    <p>Este aplicativo usa os <b>Serviços de API do YouTube</b>. Ao usar este aplicativo, você
+       concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a>.
+       Os dados tratados por meio dos Serviços de API do YouTube também estão sujeitos à
+       <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>
+       (http://www.google.com/policies/privacy).</p>
+  </div>
+
+  <h2>Dados acessados, coletados e usados</h2>
   <p>O aplicativo acessa apenas a conta do YouTube do próprio canal, com permissão para
-     enviar vídeos e definir a visibilidade e o agendamento deles. Não acessa, coleta nem
-     guarda dados de outros usuários ou espectadores.</p>
+     enviar vídeos, definir título, descrição e tags e alterar a visibilidade ou o agendamento
+     desses vídeos. Não acessa, coleta nem armazena dados de outros usuários, espectadores,
+     comentários, métricas ou outros canais.</p>
 
   <h2>Armazenamento e compartilhamento</h2>
-  <p>A credencial de acesso ao canal fica guardada de forma criptografada, como segredo
-     privado, e é usada apenas para publicar os vídeos do canal. Nenhum dado é vendido
-     ou compartilhado com terceiros.</p>
+  <p>A única informação guardada é a credencial de acesso (token OAuth) do próprio canal,
+     mantida de forma criptografada como segredo privado e usada apenas para publicar os
+     vídeos do canal. Nenhum dado é vendido, compartilhado ou divulgado a terceiros.
+     O aplicativo não usa cookies nem coleta informações de quem visita este site.</p>
 
-  <h2>Serviços de API do YouTube</h2>
-  <p>Este aplicativo usa os Serviços de API do YouTube. Ao assistir aos vídeos do canal,
-     valem os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a
-     <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.
-     O acesso concedido pode ser revogado a qualquer momento em
-     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  <h2>Revogação do acesso</h2>
+  <p>O acesso concedido ao aplicativo pode ser revogado a qualquer momento na página de
+     configurações de segurança do Google:
+     <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+
+  <h2>Exclusão de dados</h2>
+  <p>Quando o acesso é revogado, ou a pedido do dono do canal, a credencial armazenada é
+     apagada imediatamente. O aplicativo não mantém outros dados obtidos pelos Serviços de
+     API do YouTube; informações eventualmente guardadas são apagadas em até 30 dias após
+     deixarem de ser necessárias. Os vídeos publicados continuam no YouTube e podem ser
+     apagados a qualquer momento pelo dono do canal no YouTube Studio.</p>
 
   <h2>Contato</h2>
   <p>Dúvidas sobre esta política podem ser enviadas pelo canal Mundo Melhor Notícias no
      YouTube.</p>
 
-  <p><a href="index.html">← Voltar</a></p>
+  <p><a href="index.html">← Voltar</a> · <a href="termos.html">Termos de Utilização</a></p>
 </main>
 </body>
 </html>
